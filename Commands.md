@@ -3,8 +3,6 @@
 The commands differ from the Assistant commands in that they do not call upon the API on a user request. Where necessary this has already be done when starting the class.
 <br><br>
 
-**WARNING CURRENTLY WORKING ON A BETTER REPRESENTATION OF THIS PAGE**
-
 ### /debug {opt}
 
 Debug can take some options. Without any option given it will spill the beans.
