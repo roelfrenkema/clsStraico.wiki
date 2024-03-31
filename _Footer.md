@@ -1,2 +1,2 @@
 
-clsStraico.php © 2024 by Roelf Renkema is licensed under [CC BY-NC-SA 4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/)
+clsStraico.php © 2024 by Roelf Renkema is licensed under [CC BY-NC-SA 4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/) - Learn more [about Straico](https://platform.straico.com/signup?fpr=roelf14)
