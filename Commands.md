@@ -3,26 +3,56 @@
 The commands differ from the Assistant commands in that they do not call upon the API on a user request. Where necessary this has already be done when starting the class.
 <br><br>
 
-| Command | Description |
-| ------- | ----------- |
-| /gethelp | this text |
-| /websearch {term} | Do websearch on {term} |
-| /getpage {url} | Retrieve a webpage |
-| /models | List available models |
-| /setmodel {int} | Set the active model to {int}|
-| /setlanguage {language} | Set prefered language|  
-| /setmarkup {markup} | Set prefered markup.|
-| /settone {tone} | Set prefered tone for answer. |
-| /settarget {audience} | Set the target audience. |
-| /userinfo | Display userinfo |
-| /version | Current version |
-| /setwrap {int} | Set a wordwrap for ai output|         
-| /completion |  Show completion output |
-| /internals |  Show internal variables |
-| /price |  Show the token cost |
-| /words |  Show words |
-| /viewpage | Show contents of \_PAGE\_ |
-| /logon | Write conversation to file |
-| /logoff | Stop writing to file |
+**WARNING CURRENTLY WORKING ON A BETTER REPRESENTATION OF THIS PAGE**
 
+### /gethelp
+
+Shows the help page
+.
+### /getpage <url>
+
+Retrieve a webpage use full <url> and stores it in property $Straico::webPage. From here it can be used in method Straico::agentHTML2MD() or as a token _PAGE_ in your prompt. The usability of the retrieved content is up to you. Calling a PDF for instance will not work well as you can imagine. I will be working on this. For now as a little extra, this command would also read a local text based file.
+
+### /listmodels
+List available models in a nice form like:
+
+```
+Model 20
+Name: Perplexity: Sonar 8x7B Online
+Model: perplexity/sonar-medium-online
+Coins: 1 - Words: 100
+```
+The number behind model, here 20, is the number to use in the command /setmodel.
+
+### /setlanguage
+
+Set preferred language for model output. Depending on the model you use the success rate may vary. Not all models speak all language and will fall back to their default language. Also in some cases using a country code might be enough but you are encouraged to us the full name of the language.
+
+### /setmarkup
+
+Set preferred markup for the models output. You can just write markdown or text, but I also had success with mime designators like text/markdown. Machines love that shit so try if your model likes it.
+
+### /setmodel <int>
+
+Set the active model to number of model found in /listmodels. See command [/listmodels](https://github.com/roelfrenkema/clsStraico/wiki/Commands/_edit).
+
+### /settarget
+
+Set the target audience. In most assistants this will influence the output to be better suited for the target. Default is 'anyone'.
+
+### /settone
+
+Set prefered tone for answer. A further enhancement for a preciser answer. The default is 'neutral'.
+
+### /setwrap
+
+Set line lenght. Default = 0 equal to no wrapping. To facilitate devices like phones or tables you can set an environment variable in your terminal with the name 'WORD_WRAP' to set it as a default when you start the class.
+
+### /userinfo
+
+Display your userinfo.
+
+### /websearch <term>
+
+Do websearch on a given term. You can use this to find a page you want to retrieve with [/getpage](https://github.com/roelfrenkema/clsStraico/wiki/Commands/_edit)
 
