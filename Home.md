@@ -18,7 +18,7 @@ Everything is work in progress and its a hobby. All bugs are intentional to get 
 
 ## LBNL
 
-Oh , did i mention I am a professional ADHDer? 
+Oh , did i mention I am a professional ADHDer? And this text was written by a Human.
 
     
  
