@@ -5,6 +5,18 @@ The commands differ from the Assistant commands in that they do not call upon th
 
 **WARNING CURRENTLY WORKING ON A BETTER REPRESENTATION OF THIS PAGE**
 
+### /debug {opt}
+
+Debug can take some options. Without any option given it will spill the beans.
+
+Options: 
+
+* completion - the completion info returned by the api call
+* internals - the internal property settings
+* price - the price of the api call
+* words - the words used in the api call
+* version - version of the class
+
 ### /gethelp
 
 Shows the help page
