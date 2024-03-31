@@ -10,7 +10,7 @@ Writing this class is a hobby. It started because I like what the devs at [Strai
 
 ## This WIKI
 
-This wiki will eventually replace the documentation in the README.md. I think it's easier as the amount of ASSISTANTS grow and it will get agents in future. 
+This wiki will eventually replace the documentation in the [README.md](https://github.com/roelfrenkema/clsStraico/blob/main/README.md). I think it's easier as the amount of ASSISTANTS grow and it will get agents in future. 
 
 ## Keep in mind
 
