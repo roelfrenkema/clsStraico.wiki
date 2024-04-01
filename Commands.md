@@ -13,6 +13,7 @@ Options:
 * internals - the internal property settings
 * price - the price of the api call
 * words - the words used in the api call
+* user - show user data
 * version - version of the class
 
 ### /gethelp
@@ -57,10 +58,6 @@ Set prefered tone for answer. A further enhancement for a preciser answer. The d
 ### /setwrap
 
 Set line lenght. Default = 0 equal to no wrapping. To facilitate devices like phones or tables you can set an environment variable in your terminal with the name 'WORD_WRAP' to set it as a default when you start the class.
-
-### /userinfo
-
-Display your userinfo.
 
 ### /websearch <term>
 
