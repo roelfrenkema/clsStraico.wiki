@@ -1,18 +1,21 @@
 Here changes to the class and documentation are registered.
 
 
-## Updates for testing branch
+## Future Updates
 
-## Documentation
-
-**History.md** was added to the wiki repo and removed from the class repo.
+| Target | Remark |
+| ------ | ------ |
+|**WIKI**||
+|**History.md** | was added to the wiki repo and removed from the class repo.|
+|**Layout** | layout for History changed to tables.|
 
 ## Version 1.5.1 - released 02-04-24
 
-## Other
-
-**ROADMAP** added a roadmap page to the wiki.
-**Bug fixes** plenty as usual
+| Target | Remark |
+| ------ | ------ |
+|**Other**||
+|**ROADMAP** | added a roadmap page to the wiki.|
+|**Bug fixes** |plenty as usual|
 
 ## Version 1.5.0 - released 31-03-24
 
