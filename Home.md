@@ -24,9 +24,9 @@ This work is in progress and is intended as a hobby project. Any apparent bugs a
 
 Oh, did i mention I am a professional ADHDer? This text was written with my favorite AI.
 
-If you've become curious and would like to try Straico for yourself, feel free to use [this affiliate link](https://platform.straico.com/signup?fpr=roelf14){:target="_blank"}.
+If you've become curious and would like to try Straico for yourself, feel free to use [this affiliate link](https://platform.straico.com/signup?fpr=roelf14).
 
-clsStraico.php is released under [http://creativecommons.org/licenses/by-nc-sa/4.0/](http://creativecommons.org/licenses/by-nc-sa/4.0/){:target="_blank"}
+clsStraico.php is released under [http://creativecommons.org/licenses/by-nc-sa/4.0/](http://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 
     
