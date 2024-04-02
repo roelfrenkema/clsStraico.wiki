@@ -33,8 +33,8 @@ Here changes to the class and documentation are registered.
 |**/textcheck**| renames **/judge** and was updated with better prompt.|
 |**/rephrase**| was removed as **/textcheck** should fully replace it|
 |**OTHER**||
-|**apikey** - check if apikey is passed and correct. Check in \_-construct as well in Straico::apiUser|
-|**debug user** - removed command /userinfo and added user as option for debug|
+|**apikey** | check if apikey is passed and correct. Check in \_-construct as well in Straico::apiUser|
+|**debug user** | removed command /userinfo and added user as option for debug|
 
 ## Version 1.4.0 - released 31-03-24
 
