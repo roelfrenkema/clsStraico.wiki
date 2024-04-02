@@ -1,61 +1,61 @@
 ## Description
 
 **clsStraico** has a growing list of assistants that can be called with commands preceded by a backslash. The assistants will in generally depend on the model you choose for their effectiveness. A role playing assistant f.i. will not be as good in a model tuned to programming as in a model tuned to chat and especially role play. I have chosen not to fix a model and leave this up to you.
-<br><br>
 
-### /academic <topic>
 
-research a <topic> and present the result in paper or article format.
+### /academic \<topic\>
 
-### /bigblog <topic>
+research a \<topic\> and present the result in paper or article format.
 
-Write blog on subject of 1000 words on <topic>.
+### /bigblog \<topic\>
 
-### /dream <description>
+Write blog on subject of 1000 words on \<topic\>.
 
-Create a prompt for Stability AI on <description>
+### /dream \<description\>
 
-### /enhance <prompt>
+Create a prompt for Stability AI on \<description\>
 
-Helps user to enhance a <prompt> to craft a better prompt.
+### /enhance \<prompt\>
 
-### /factcheck <text>
+Helps user to enhance a \<prompt\> to craft a better prompt.
+
+### /factcheck \<text\>
 
 Check a text on a rumor, conspiracy or anything.
 
-### /gist <text>
+### /gist \<text\>
 
-Give a gist of a <text>.
+Give a gist of a \<text\>.
 
-### /html2md <html>
+### /html2md \<html\>
 
 Convert HTML to Markdown
 
-### /mediumblog <topic>
+### /mediumblog \<topic\>
 
-Write blog on <topic> of 600 words.
+Write blog on \<topic\> of 600 words.
 
-### /mkpwd <request>
+### /mkpwd \<request\>
 
-Create password on <request> report on strength. Very Strong.
+Create password on \<request\> report on strength. Very Strong.
 
-### /regex <request>
+### /regex \<request\>
 
-Produce a regular expression for <request>.
+Produce a regular expression for \<request\>.
 
-### /smallblog <topic>
+### /smallblog \<topic\>
 
-Write blog on <topic> of 300 words.
+Write blog on \<topic\> of 300 words.
 
-### /textcheck <text>
+### /textcheck \<text\>
 
-Checks a <text>.
+Checks a \<text\>.
 
-### /todo <task>
+### /todo \<task\>
 
-Create todo list for <task>.
+Create todo list for \<task\>.
 
-### /tux <help>
+### /tux \<help\>
 
-Tux is present to <help> you with linux
+Tux is present to \<help\> you with linux
 
