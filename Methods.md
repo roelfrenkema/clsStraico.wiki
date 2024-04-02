@@ -4,217 +4,306 @@ Here you will find the methods used in the class. Most will be private but the p
 <br><br>
 
 
-### function \_\_construct()
+### \_\_construct()
 
-Input   : not applicable<br>
-Output  : none<br>
-Purpose : Sets default values on instantiated object.<br>
-Remarks : At this moment do not fiddle with it for settings. They will be overwritten in new releases.
+|   |   |
+|---|---|
+|Input  |not applicable|
+|Output |none|
+|Purpose|Sets default values on instantiated object.|
+|Remarks|At this moment do not fiddle with it for settings. They will be overwritten in new releases.|
 
-### public function userPrompt()
+### userPrompt()
 
-Input   : user input will be gathered through readline    
-Output  : no direct output  
-Purpose : gathering user prompt and either act on it as a command or as prompt    
-Remarks : none
+|   |   |
+|---|---|
+| Visibility|public|
+|Input  |user input will be gathered through readline|
+|Output |no direct output|
+|Purpose|gathering user prompt and either act on it as a command or as prompt|
+|Remarks|none|
 
-### public function apiCompletion($aiMessage)
+### apiCompletion($aiMessage)
 
-Input   : prompt    
-Output  : api response  
-Purpose : communicates with the api    
-Remarks : none
+|   |   |
+|---|---|
+| Visibility|public|
+|Input  |prompt  |
+|Output |api response|
+|Purpose|communicates with the api  |
+|Remarks|none|
 
-### private function agentAcademic($input)
+### agentAcademic($input)
 
-Input   : a user topic  
-Output  : a paper or article  
-Purpose : do research on topic and prive the result as an article or paper.  
-Remarks : none  
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |a user topic|
+|Output |a paper or article|
+|Purpose|do research on topic and prive the result as an article or paper.|
+|Remarks|none|
 
-### 	private function agentBBlog($input)
+### 	agentBBlog($input)
 
-Input   : a user topic  
-Output  : A blog   
-Purpose : Quick create a blog of 1000 words about the topic.  
-Remarks : none  
-
-
-### private function agentDream($input)
-
-Input   : a user topic  
-Output  : a prompt   
-Purpose : create a prompt for stability ai.  
-Remarks : none  
-
-### private function agentEnhancePrompt($input)
-
-Input   : a user prompt  
-Output  : a better prompt   
-Purpose : create a prompt for use in ai.  
-Remarks : none  
-
-### private function agentFactcheck($input)
-
-Input   : a user text   
-Output  : a factcheck   
-Purpose : Factcheck any given text file.  
-Remarks : can be used in combination with \_PAGE\_ to check webpages
-
-### private function agentGist($input)
-
-Input   : a user text   
-Output  : a gist of the text   
-Purpose : gives a gist of the text with neurodivers people in mind  
-Remarks : can be used in combination with \_PAGE\_ 
-
-### private function agentHtml2md($input)
-
-Input   : a user html text   
-Output  : markdown text   
-Purpose : converts a html text to markdown  
-Remarks : can be used in combination with \_PAGE\_ 
-
-### private function agentMBlog($input)
-
-Input   : a user topic  
-Output  : A blog   
-Purpose : Quick create a blog of 600 words about the topic.  
-Remarks : none  
-
-### private function agentMkpwd($input)
-
-Input   : a request to create a password  
-Output  : a password tailored to user input   
-Purpose : create a password for user and comment on its strenght  
-Remarks : none  
-
-### private function agentRegEx($input)
-
-Input   : a request for a regular expression  
-Output  : a regular expression   
-Purpose : create a regular expression for user  
-Remarks : none
-
-### private function agentSBlog($input)  
-
-Input   : a user topic  
-Output  : A blog   
-Purpose : Quick create a blog of 300 words about the topic.  
-Remarks : none  
-
-### private function agentTextcheck($input)
-
-Input   : a user text  
-Output  : commented better text   
-Purpose : create strong text  
-Remarks : this will use /settone /settarget /setmarkup and /setlanguage and therefor the result will be very dependent on these properties. 
-
-### private function agentTodo($input)
-
-Input   : a task  
-Output  : a todo list   
-Purpose : create a todo list for task  
-Remarks : none
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |a user topic||
+|Output |A blog |
+|Purpose|Quick create a blog of 1000 words about the topic.|
+|Remarks|none|
 
 
-### private function agentTux($input)
-  
-Input   : a programming problem  
-Output  : a solution   
-Purpose : help user with Linux  
-Remarks : none
+### agentDream($input)
 
-### private function apiModels()
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |a user topic|
+|Output |a prompt |
+|Purpose|create a prompt for stability ai.|
+|Remarks|none|
 
-Input   : none  
-Output  : api models   
-Purpose : gets called once by \_\_construct and models are stored  
-Remarks : none
+### agentEnhancePrompt($input)
 
-### private function apiUser()
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |a user prompt|
+|Output |a better prompt |
+|Purpose|create a prompt for use in ai.|
+|Remarks|none|
 
-Input   : none  
-Output  : api user data   
-Purpose : gets called once by \_\_construct and data is stored  
-Remarks : has an apikey check that can quit the class
+### agentFactcheck($input)
 
-### private function changeModel($input)
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |a user text |
+|Output |a factcheck |
+|Purpose|Factcheck any given text file.|
+|Remarks|can be used in combination with \_PAGE\_ to check webpages|
 
-Input   : integer for the model  
-Output  : reports new model set   
-Purpose : switch to other model  
-Remarks : the integer can be found by [/listmodels](https://github.com/roelfrenkema/clsStraico/wiki/Commands#listmodels) 
+### agentGist($input)
 
-### private function debugCompletion()
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |a user text |
+|Output |a gist of the text |
+|Purpose|gives a gist of the text with neurodivers people in mind|
+|Remarks|can be used in combination with \_PAGE\_ |
 
-Input   : none  
-Output  : reports completion info of last call  
-Purpose : debugging class  
-Remarks : none
+### agentHtml2md($input)
 
-### private function debugInternals()
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |a user html text |
+|Output |markdown text |
+|Purpose|converts a html text to markdown|
+|Remarks|can be used in combination with \_PAGE\_ |
 
-Input   : none  
-Output  : reports class state   
-Purpose : debugging class  
-Remarks : none
+### agentMBlog($input)
 
-### private function debugPrice()
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |a user topic|
+|Output |A blog |
+|Purpose|Quick create a blog of 600 words about the topic.|
+|Remarks|none|
 
-Input   : none  
-Output  : reports price of last call   
-Purpose : debugging class  
-Remarks : none
+### agentMkpwd($input)
 
-### private function debugUser()
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |a request to create a password|
+|Output |a password tailored to user input |
+|Purpose|create a password for user and comment on its strenght|
+|Remarks|none|
 
-Input   : none  
-Output  : reports current user data   
-Purpose : debugging class  
-Remarks : none
+### agentRegEx($input)
 
-### private function debugWords()
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |a request for a regular expression|
+|Output |a regular expression |
+|Purpose|create a regular expression for user|
+|Remarks|none|
 
-Input   : none  
-Output  : reports words used in last call   
-Purpose : debugging class  
-Remarks : none
+### agentSBlog($input)|
 
-### private function getWebpage($url)
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |a user topic|
+|Output |A blog |
+|Purpose|Quick create a blog of 300 words about the topic.|
+|Remarks|none|
 
-Input   : url of page  
-Output  : report if page was collected   
-Purpose : retrieve a webpage for usage  
-Remarks : none
+### agentTextcheck($input)
 
-### private function listModels()
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |a user text|
+|Output |commented better text |
+|Purpose|create strong text|
+|Remarks|this will use /settone /settarget /setmarkup and /setlanguage and therefor the result will be very dependent on these properties. |
 
-Input   : none  
-Output  : report models available   
-Purpose : Show a list of all models with an integer to switch  
-Remarks : none
+### agentTodo($input)
 
-### private function listHelp()
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |a task|
+|Output |a todo list |
+|Purpose|create a todo list for task|
+|Remarks|none|
 
-Input   : none  
-Output  : help page   
-Purpose : Show help for commands  
-Remarks : none
 
-### private function stopPrompt()
+### agentTux($input)
+|
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |a programming problem|
+|Output |a solution |
+|Purpose|help user with Linux|
+|Remarks|none|
 
-Input   : none (yet) 
-Output  : goodbye   
-Purpose : Ordely leave class  
-Remarks : none
+### apiModels()
 
-### private function webSearch( $strQ )
+|   |   |
+|---|---|
+| Visibility|private |
+|Input  |none|
+|Output |api models |
+|Purpose|gets called once by \_\_construct and models are stored|
+|Remarks|none|
 
-Input   : websearch term 
-Output  : search results   
-Purpose : Find webpages to use  
-Remarks : none
+### apiUser()
+
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |none|
+|Output |api user data |
+|Purpose|gets called once by \_\_construct and data is stored|
+|Remarks|has an apikey check that can quit the class|
+
+### changeModel($input)
+
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |integer for the model|
+|Output |reports new model set |
+|Purpose|switch to other model|
+|Remarks|the integer can be found by [/listmodels](https://github.com/roelfrenkema/clsStraico/wiki/Commands#listmodels) |
+
+### debugCompletion()
+
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |none|
+|Output |reports completion info of last call|
+|Purpose|debugging class|
+|Remarks|none|
+
+### debugInternals()
+
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |none|
+|Output |reports class state |
+|Purpose|debugging class|
+|Remarks|none|
+
+### debugPrice()
+
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |none|
+|Output |reports price of last call |
+|Purpose|debugging class|
+|Remarks|none|
+
+### debugUser()
+
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |none|
+|Output |reports current user data |
+|Purpose|debugging class|
+|Remarks|none|
+
+### debugWords()
+
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |none|
+|Output |reports words used in last call |
+|Purpose|debugging class|
+|Remarks|none|
+
+### getWebpage($url)
+
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |url of page|
+|Output |report if page was collected |
+|Purpose|retrieve a webpage for usage|
+|Remarks|none|
+
+### listModels()
+
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |none|
+|Output |report models available |
+|Purpose|Show a list of all models with an integer to switch|
+|Remarks|none|
+
+### listHelp()
+
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |none|
+|Output |help page |
+|Purpose|Show help for commands|
+|Remarks|none|
+
+### stopPrompt()
+
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |none (yet) 
+|Output |goodbye |
+|Purpose|Ordely leave class|
+|Remarks|none|
+
+### webSearch( $strQ )
+
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |websearch term| 
+|Output |search results |
+|Purpose|Find webpages to use|
+|Remarks|none|
 
 
 

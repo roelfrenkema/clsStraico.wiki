@@ -3,20 +3,59 @@
 **clsStraico** has a growing list of assistants that can be called with commands preceded by a backslash. The assistants will in generally depend on the model you choose for their effectiveness. A role playing assistant f.i. will not be as good in a model tuned to programming as in a model tuned to chat and especially role play. I have chosen not to fix a model and leave this up to you.
 <br><br>
 
-| Agent | Description |
-| ----- | ----------- |   
-| /factcheck {fact} | Check on a rumor, conspiracy or anything |
-| /dream | provides prompt for the text-to-image model Stable Difussion |
-| /gist | Give a neurodiverse gist of page retrieved by getpage |
-| /todo {task} | Create todo list, Sonnet is highly recomended. |
-| /tux {request} - helps you coding |
-| /textcheck {text} | Judge a text on form tone and spelling |
-| /smallblog {subject} |  write a small 300 word blog on subject. Modify output with /settone, /settarget, /setlanguage, /setmarkup.    |
-| /mediumblog {subject} |  write a small 600 word blog on subject. Modify output with /settone, /settarget, /setlanguage, /setmarkup.  |
-| /bigblog {subject} |  write a small 1000 word blog on subject. Modify output with /settone, /settarget, /setlanguage, /setmarkup.  |
-| /enhance | helps user to enhance the prompt to craft a better prompt. |
-| /academic | research a topic and present the result in paper or article format |
-| /regex | produce a requested regular expression |
-| /mkpwd | Create password report on strength. Very Strong. |
+### /academic <topic>
 
- 
+research a <topic> and present the result in paper or article format.
+
+### /bigblog <topic>
+
+Write blog on subject of 1000 words on <topic>.
+
+### /dream <description>
+
+Create a prompt for Stability AI on <description>
+
+### /enhance <prompt>
+
+Helps user to enhance a <prompt> to craft a better prompt.
+
+### /factcheck <text>
+
+Check a text on a rumor, conspiracy or anything.
+
+### /gist <text>
+
+Give a gist of a <text>.
+
+### /html2md <html>
+
+Convert HTML to Markdown
+
+### /mediumblog <topic>
+
+Write blog on <topic> of 600 words.
+
+### /mkpwd <request>
+
+Create password on <request> report on strength. Very Strong.
+
+### /regex <request>
+
+Produce a regular expression for <request>.
+
+### /smallblog <topic>
+
+Write blog on <topic> of 300 words.
+
+### /textcheck <text>
+
+Checks a <text>.
+
+### /todo <task>
+
+Create todo list for <task>.
+
+### /tux <help>
+
+Tux is present to <help> you with linux
+
