@@ -13,31 +13,28 @@ Here changes to the class and documentation are registered.
 
 | Target | Remark |
 | ------ | ------ |
-|**Other**||
+|**OTHER**||
 |**ROADMAP** | added a roadmap page to the wiki.|
 |**Bug fixes** |plenty as usual|
 
 ## Version 1.5.0 - released 31-03-24
 
 
-## Methods
-
-**private function agentDream** provides prompt for the text-to-image model Stable Difussion
-**private function agentGist($input)** now wil take input from cli too you will still be able to use \_PAGE\_ as input.
-**private function agentTextcheck($input)** new name for judge method. Seem nicer right? 
-
-## Commands
-
-**/userinfo** removed. Use **/debug user** now. 
-**/research** changed name to **/academic** to reflect method and prompt.
-**/dream** provides prompt for the text-to-image model Stable Difussion
-**/textcheck** renames **/judge** and was updated with better prompt.
-**/rephrase** was removed as **/textcheck** should fully replace it
-
-## Other
-
-**apikey** - check if apikey is passed and correct. Check in \_-construct as well in Straico::apiUser
-**debug user** - removed command /userinfo and added user as option for debug
+| Target | Remark |
+| ------ | ------ |
+|**METHODS**||
+|**private function agentDream** |provides prompt for the text-to-image model Stable Difussion|
+|**private function agentGist($input)** |now wil take input from cli too you will still be able to use \_PAGE\_ as input.|
+|**private function agentTextcheck($input)**| new name for judge method. Seem nicer right? |
+|**COMMANDS**||
+|**/userinfo**| removed. Use **/debug user** now. |
+|**/research** |changed name to **/academic** to reflect method and prompt.|
+|**/dream**| provides prompt for the text-to-image model Stable Difussion|
+|**/textcheck**| renames **/judge** and was updated with better prompt.|
+|**/rephrase**| was removed as **/textcheck** should fully replace it|
+|**OTHER**||
+|**apikey** - check if apikey is passed and correct. Check in \_-construct as well in Straico::apiUser|
+|**debug user** - removed command /userinfo and added user as option for debug|
 
 ## Version 1.4.0 - released 31-03-24
 
