@@ -14,7 +14,8 @@ In embracing AI, we not only witness a technological revolution but also a shift
 
 
 ***
-**To use this class you need to set STRAICO_APIKEY environment variable with your apikey.**
+**To use this class you need to set STRAICO_APIKEY environment variable with your apikey.**  
+Thanks Laura for pointing this omission out.
 ***
 
 ## This WIKI
