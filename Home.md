@@ -12,7 +12,7 @@ I firmly believe that AI will fundamentally alter the way we interact with the i
 
 In embracing AI, we not only witness a technological revolution but also a shift towards a more equitable distribution of power. As this technology continues to evolve, I am eager to see how it shapes the future of our digital world.
 
-** To use this class you need to set STRAICO_APIKEY environment variable with your apikey. **
+**To use this class you need to set STRAICO_APIKEY environment variable with your apikey.**
 
 ## This WIKI
 
