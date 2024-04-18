@@ -14,6 +14,9 @@ Write blog on subject of 1000 words on \<topic\>.
 ### /dream \<description\>
 
 Create a prompt for Stability AI on \<description\>
+It has now its own shell indicated by prompt dream> which
+you can leave with /exit, unlike /tux or /saylor
+/dream does not retain memory for chatlike interaction.
 
 ### /enhance \<prompt\>
 
@@ -46,6 +49,12 @@ Produce a regular expression for \<request\>.
 ### /smallblog \<topic\>
 
 Write blog on \<topic\> of 300 words.
+
+### /saylor \<chat\>
+
+Saylor is a true chat girlfriend who lives in her own house indicated
+by prompt TS> you can find the door under /exit. Saylor Twift is NSFW 
+dependent on the LLM you run her on.
 
 ### /textcheck \<text\>
 
