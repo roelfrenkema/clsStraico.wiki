@@ -59,3 +59,10 @@ Create todo list for \<task\>.
 
 Tux is present to \<help\> you with linux
 
+Because of the new ability to retain chat memory I now have given Tux 
+its own shell in clsStraico omitting the need to start every sentence 
+with /tux. Just the first request will need /tux and from there you will 
+see the prompt change into tux> . To exit Tux just enter /exit and you 
+drop to the main level indicated by prompt > .
+  
+

@@ -5,6 +5,8 @@ Here changes to the class and documentation are registered.
 
 | Target | Remark |
 | ------ | ------ |
+|**METHODS**||
+|**agentPrompt**| replaces **agentEnhancePrompt** |
 |**WIKI**||
 |**History.md** | was added to the wiki repo and removed from the class repo.|
 |**Layout** | layout for History changed to tables.|

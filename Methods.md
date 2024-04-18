@@ -64,16 +64,6 @@ Here you will find the methods used in the class. Most will be private but the p
 |Purpose|create a prompt for stability ai.|
 |Remarks|none|
 
-### agentEnhancePrompt($input)
-
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |a user prompt|
-|Output |a better prompt |
-|Purpose|create a prompt for use in ai.|
-|Remarks|none|
-
 ### agentFactcheck($input)
 
 |   |   |
@@ -123,6 +113,17 @@ Here you will find the methods used in the class. Most will be private but the p
 |Output |a password tailored to user input |
 |Purpose|create a password for user and comment on its strenght|
 |Remarks|none|
+
+### agentPrompt($input)
+
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |a user prompt|
+|Output |a better prompt |
+|Purpose|create a prompt for use in ai.|
+|Remarks|none|
+
 
 ### agentRegEx($input)
 
