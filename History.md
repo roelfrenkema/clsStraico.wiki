@@ -1,15 +1,18 @@
 Here changes to the class and documentation are registered.
 
 
-## Future Updates
+## Version 1.6.1 - released 18-04-24
 
 | Target | Remark |
 | ------ | ------ |
 |**METHODS**||
 |**agentPrompt**| replaces **agentEnhancePrompt** |
+|**getInput**| new global usable readline routine |
 |**WIKI**||
 |**History.md** | was added to the wiki repo and removed from the class repo.|
 |**Layout** | layout for History changed to tables.|
+|**OTHER**||
+|**CHAT**|| now retains chat history to enable chats|
 
 ## Version 1.5.1 - released 02-04-24
 
