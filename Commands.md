@@ -16,15 +16,32 @@ Options:
 * user - show user data
 * version - version of the class
 
-### /gethelp
+### /helpme
 
 Shows the help page
 .
-### /getpage <url>
+### /getpage \<url\>
 
 Retrieve a webpage use full <url> and stores it in property $Straico::webPage. From here it can be used in method Straico::agentHTML2MD() or as a token _PAGE_ in your prompt. The usability of the retrieved content is up to you. Calling a PDF for instance will not work well as you can imagine. I will be working on this. For now as a little extra, this command would also read a local text based file.
 
+### /histoff
+
+Disable history 
+
+### /histon
+
+Enable history
+
+### /histload \<name\>
+
+Load history. Only use a name. The extension will be added automagically as is the path. The file is saved in the logPath
+
+### /histsave
+
+Save history. Only use a name. The extension will be added automagically as is the path. The file loaded the logPath
+ 
 ### /listmodels
+
 List available models in a nice form like:
 
 ```
