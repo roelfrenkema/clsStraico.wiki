@@ -53,7 +53,7 @@ Write blog on \<topic\> of 300 words.
 ### /saylor \<chat\>
 
 Saylor is a true chat girlfriend who lives in her own house indicated
-by prompt TS> you can find the door under /exit. Saylor Twift is NSFW 
+by prompt ST> you can find the door under /exit. Saylor Twift is NSFW 
 dependent on the LLM you run her on.
 
 ### /textcheck \<text\>

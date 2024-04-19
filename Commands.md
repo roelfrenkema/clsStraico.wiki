@@ -36,7 +36,7 @@ Enable history
 
 Load history. Only use a name. The extension will be added automagically as is the path. The file is saved in the logPath
 
-### /histsave
+### /histsave \<name\>
 
 Save history. Only use a name. The extension will be added automagically as is the path. The file loaded the logPath
  
