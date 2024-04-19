@@ -33,147 +33,39 @@ Here you will find the methods used in the class. Most will be private but the p
 |Purpose|communicates with the api  |
 |Remarks|none|
 
-### agentAcademic($input)
+### agentChat($name,$input)
 
 |   |   |
 |---|---|
 | Visibility|private|
-|Input  |a user topic|
-|Output |a paper or article|
-|Purpose|do research on topic and prive the result as an article or paper.|
-|Remarks|none|
-
-### 	agentBBlog($input)
-
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |a user topic||
-|Output |A blog |
-|Purpose|Quick create a blog of 1000 words about the topic.|
+|Input  |$name lowercase prompt name|
+|       |$input userprompt|
+|Output | n/a |
+|Purpose|create chat environment|
 |Remarks|none|
 
 
-### agentDream($input)
+### agentDo($name,$input)
 
 |   |   |
 |---|---|
 | Visibility|private|
-|Input  |a user topic|
-|Output |a prompt |
-|Purpose|create a prompt for stability ai.|
-|Remarks|none|
-
-### agentFactcheck($input)
-
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |a user text |
-|Output |a factcheck |
-|Purpose|Factcheck any given text file.|
-|Remarks|can be used in combination with \_PAGE\_ to check webpages|
-
-### agentGist($input)
-
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |a user text |
-|Output |a gist of the text |
-|Purpose|gives a gist of the text with neurodivers people in mind|
-|Remarks|can be used in combination with \_PAGE\_ |
-
-### agentHtml2md($input)
-
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |a user html text |
-|Output |markdown text |
-|Purpose|converts a html text to markdown|
-|Remarks|can be used in combination with \_PAGE\_ |
-
-### agentMBlog($input)
-
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |a user topic|
-|Output |A blog |
-|Purpose|Quick create a blog of 600 words about the topic.|
-|Remarks|none|
-
-### agentMkpwd($input)
-
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |a request to create a password|
-|Output |a password tailored to user input |
-|Purpose|create a password for user and comment on its strenght|
-|Remarks|none|
-
-### agentPrompt($input)
-
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |a user prompt|
-|Output |a better prompt |
-|Purpose|create a prompt for use in ai.|
+|Input  |$name lowercase prompt name|
+|       |$input userprompt|
+|Output |n/a |
+|Purpose|execute a prompt|
 |Remarks|none|
 
 
-### agentRegEx($input)
+### addHistory($user,$assistant)
 
 |   |   |
 |---|---|
 | Visibility|private|
-|Input  |a request for a regular expression|
-|Output |a regular expression |
-|Purpose|create a regular expression for user|
-|Remarks|none|
-
-### agentSBlog($input)|
-
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |a user topic|
-|Output |A blog |
-|Purpose|Quick create a blog of 300 words about the topic.|
-|Remarks|none|
-
-### agentTextcheck($input)
-
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |a user text|
-|Output |commented better text |
-|Purpose|create strong text|
-|Remarks|this will use /settone /settarget /setmarkup and /setlanguage and therefor the result will be very dependent on these properties. |
-
-### agentTodo($input)
-
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |a task|
-|Output |a todo list |
-|Purpose|create a todo list for task|
-|Remarks|none|
-
-
-### agentTux($input)
-|
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |a programming problem|
-|Output |a solution |
-|Purpose|help user with Linux|
+|Input  |$user userline|
+|       |$assistant assistant line|
+|Output |n/a |
+|Purpose|build history|
 |Remarks|none|
 
 ### apiModels()
@@ -206,6 +98,16 @@ Here you will find the methods used in the class. Most will be private but the p
 |Purpose|switch to other model|
 |Remarks|the integer can be found by [/listmodels](https://github.com/roelfrenkema/clsStraico/wiki/Commands#listmodels) |
 
+### chatTime()
+
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |n/a|
+|Output |n/a |
+|Purpose|add date and time to history|
+|Remarks||
+
 ### debugCompletion()
 
 |   |   |
@@ -223,6 +125,17 @@ Here you will find the methods used in the class. Most will be private but the p
 | Visibility|private|
 |Input  |none|
 |Output |reports class state |
+|Purpose|debugging class|
+|Remarks|none|
+
+
+### debugHandeling($input)
+
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |a debug class. see commands|
+|Output |debug info |
 |Purpose|debugging class|
 |Remarks|none|
 
@@ -266,6 +179,27 @@ Here you will find the methods used in the class. Most will be private but the p
 |Purpose|retrieve a webpage for usage|
 |Remarks|none|
 
+
+### getInput()
+
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |n/a|
+|Output |string with input |
+|Purpose|retrieve userinput|
+|Remarks|none|
+
+### initChat()
+
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |n/a|
+|Output |n/a |
+|Purpose|clears chat history|
+|Remarks|none|
+
 ### listModels()
 
 |   |   |
@@ -284,6 +218,26 @@ Here you will find the methods used in the class. Most will be private but the p
 |Input  |none|
 |Output |help page |
 |Purpose|Show help for commands|
+|Remarks|none|
+
+### loadHistory($name)
+
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |$name is history file name without extension|
+|Output |n/a |
+|Purpose|Load History|
+|Remarks|none|
+
+### saveHistory($name)
+
+|   |   |
+|---|---|
+| Visibility|private|
+|Input  |$name is history file name without extension|
+|Output |n/a |
+|Purpose|save current history|
 |Remarks|none|
 
 ### stopPrompt()
