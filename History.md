@@ -1,5 +1,12 @@
 Here changes to the class and documentation are registered.
 
+## Version 1.7.1 - released 19-04-24
+
+ I updated it to v1.7.0 most important are the /histsave and /histload 
+ commands that will save the history in json format. History now has an 
+ own method addHistory that will fill history as well a local version 
+ for the Straico API and load history and translating it to usage for 
+ the Straico Api
 
 ## Version 1.6.1 - released 18-04-24
 
