@@ -23,10 +23,6 @@ The Straico dev's acknowledge the power of CLI. A bird wispered to me some are a
 
 A few improvements I would like to see:
 
-* change the current request **message** parameter to the common **messages** parameter facilitating the roles **system**, **assistant** and **user** 
+* Open API compliant implementation. 
 
 Please add any you would like here.
-
-
-
-  
