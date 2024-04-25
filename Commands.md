@@ -39,6 +39,10 @@ Load history. Only use a name. The extension will be added automagically as is t
 ### /histsave \<name\>
 
 Save history. Only use a name. The extension will be added automagically as is the path. The file loaded the logPath
+
+### /loop \<prompt\>
+
+Loop will run your prompt through all available models. Nice if you don't know which model might give you best results.
  
 ### /listmodels
 
