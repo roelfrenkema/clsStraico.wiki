@@ -28,30 +28,30 @@ Except for the HELP constant these are all the main prompts for the several agen
 ### Private properties
 
 | Property | Description |
-| =======  | =========== |
-|   private $aiAnswer;   | answer of ai| 
-|   private $aiInput     | complete ai input| 
-|   private $aiOutput    | complete ai output| 
-|   private $aiRole      | Keep track of the role| 
-|   private $apiKey      | secure apiKey| 
-|   private $arModels    | filled with available models| 
-|   private $chatHistory | Keep a history to emulate chat| 
-|   private $chatRoll    | Keep a history use internal| 
-|   private $clsVersion  | version | 
-|   private $userAgent   | Useragent string| 
-|   private $usrPrompt   | userprompt preserved getInput()| 
+| ---  | ---  |
+| private $aiAnswer | answer of ai|
+| private $aiInput     | complete ai input|
+| private $aiOutput    | complete ai output|
+| private $aiRole      | Keep track of the role|
+| private $apiKey      | secure apiKey|
+| private $arModels    | filled with available models|
+| private $chatHistory | Keep a history to emulate chat|
+| private $chatRoll    | Keep a history use internal|
+| private $clsVersion  | version |
+| private $userAgent   | Useragent string|
+| private $usrPrompt   | userprompt preserved getInput()|
 
 ### Public properties
 
-*  public $aiLog         //log convo to file true/false
-*  public $aiModel       //current working model
-*  public $aiWrap        //wrap output.
-*  public $arUser        //filled with userdata
-*  public $historySwitch //use history true/false
-*  public $logPath       //log path also used for history
-*  public $pubRole       //Current chat role
-*  public $userPipe      //user pipecommand
-*  public $webPage       //filled with _PAGE_ data
-
-
+| property | Description |
+| --- | --- |
+|  public $aiLog         |log convo to file true/false|
+|  public $aiModel       |current working model|
+|  public $aiWrap        |wrap output.|
+|  public $arUser        |filled with userdata|
+|  public $historySwitch |use history true/false|
+|  public $logPath       |log path also used for history|
+|  public $pubRole       |Current chat role|
+|  public $userPipe      |user pipecommand|
+|  public $webPage       |filled with _PAGE_ data|
 
