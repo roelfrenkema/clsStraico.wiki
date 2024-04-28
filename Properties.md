@@ -27,17 +27,19 @@ Except for the HELP constant these are all the main prompts for the several agen
   
 ### Private properties
 
-*  private $aiAnswer;   //answer of ai
-*  private $aiInput     //complete ai input
-*  private $aiOutput    //complete ai output
-*  private $aiRole      //Keep track of the role
-*  private $apiKey      //secure apiKey
-*  private $arModels    //filled with available models
-*  private $chatHistory //Keep a history to emulate chat
-*  private $chatRoll    //Keep a history use internal
-*  private $clsVersion  //version 
-*  private $userAgent   //Useragent string
-*  private $usrPrompt   //userprompt preserved getInput()
+| Property | Description |
+| =======  | =========== |
+|   private $aiAnswer;   | answer of ai| 
+|   private $aiInput     | complete ai input| 
+|   private $aiOutput    | complete ai output| 
+|   private $aiRole      | Keep track of the role| 
+|   private $apiKey      | secure apiKey| 
+|   private $arModels    | filled with available models| 
+|   private $chatHistory | Keep a history to emulate chat| 
+|   private $chatRoll    | Keep a history use internal| 
+|   private $clsVersion  | version | 
+|   private $userAgent   | Useragent string| 
+|   private $usrPrompt   | userprompt preserved getInput()| 
 
 ### Public properties
 
