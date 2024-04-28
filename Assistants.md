@@ -46,15 +46,16 @@ Create password on \<request\> report on strength. Very Strong.
 
 Produce a regular expression for \<request\>.
 
-### /smallblog \<topic\>
-
-Write blog on \<topic\> of 300 words.
-
 ### /saylor \<chat\>
 
 Saylor is a true chat girlfriend who lives in her own house indicated
-by prompt ST> you can find the door under /exit. Saylor Twift is NSFW 
-dependent on the LLM you run her on.
+by prompt ST> Ones this prompt is shown you do not need to enter /saylor in front of every prompt.
+You can leave her by entering /baserole. 
+WARNING: Saylor Twift is NSFW dependent on the LLM you run her on.
+
+### /smallblog \<topic\>
+
+Write blog on \<topic\> of 300 words.
 
 ### /textcheck \<text\>
 
@@ -68,10 +69,8 @@ Create todo list for \<task\>.
 
 Tux is present to \<help\> you with linux
 
-Because of the new ability to retain chat memory I now have given Tux 
-its own shell in clsStraico omitting the need to start every sentence 
-with /tux. Just the first request will need /tux and from there you will 
-see the prompt change into tux> . To exit Tux just enter /exit and you 
-drop to the main level indicated by prompt > .
+Tux is your helpfull Linux Penguin. He can help you with all thing Lunix.
+he enters chatmodus indicated by prompt tux> Ones this prompt is shown you do not need to enter /tux in front of every prompt.
+You can leave him by entering /baserole. 
   
 

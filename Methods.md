@@ -1,264 +1,80 @@
 ## Description
 
-Here you will find the methods used in the class. Most will be private but the public ones are available to you when using the class in your own programming. Please be aware that any changes to the class itself will be overwritten by updates.
+Here you will find the methods used in the class as of v1.10.1. Most will be private but the public ones are available to you when using the class in your own programming. Please be aware that any changes to the class itself will be overwritten by updates.
 <br><br>
 
+### private function addHistory($user, $assistant)
 
-### \_\_construct()
+Add user prompt and model anser to current history
 
-|   |   |
-|---|---|
-|Input  |not applicable|
-|Output |none|
-|Purpose|Sets default values on instantiated object.|
-|Remarks|At this moment do not fiddle with it for settings. They will be overwritten in new releases.|
+### private function addLog($user, $assistant)
 
-### userPrompt()
+Add user prompt and model anser to current history
 
-|   |   |
-|---|---|
-| Visibility|public|
-|Input  |user input will be gathered through readline|
-|Output |no direct output|
-|Purpose|gathering user prompt and either act on it as a command or as prompt|
-|Remarks|none|
+### private function agentDo($sysRole, $userInput)
 
-### apiCompletion($aiMessage)
+Execute assistant prompts that have no chat need
 
-|   |   |
-|---|---|
-| Visibility|public|
-|Input  |prompt  |
-|Output |api response|
-|Purpose|communicates with the api  |
-|Remarks|none|
+### private function apiModels()
 
-### agentChat($name,$input)
+Retrieves list with current models
 
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |$name lowercase prompt name|
-|       |$input userprompt|
-|Output | n/a |
-|Purpose|create chat environment|
-|Remarks|none|
+### private function apiPipe()
 
+Executes the pipe command
 
-### agentDo($name,$input)
+### private function apiUser()
 
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |$name lowercase prompt name|
-|       |$input userprompt|
-|Output |n/a |
-|Purpose|execute a prompt|
-|Remarks|none|
+Collects the user data
 
+### private function changeModel($input)
 
-### addHistory($user,$assistant)
+Changes the current model
 
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |$user userline|
-|       |$assistant assistant line|
-|Output |n/a |
-|Purpose|build history|
-|Remarks|none|
+### private function chatTime()
 
-### apiModels()
+Obsolete !!!!
 
-|   |   |
-|---|---|
-| Visibility|private |
-|Input  |none|
-|Output |api models |
-|Purpose|gets called once by \_\_construct and models are stored|
-|Remarks|none|
+### private function getWebpage($url)
 
-### apiUser()
+Collects a requested Page
 
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |none|
-|Output |api user data |
-|Purpose|gets called once by \_\_construct and data is stored|
-|Remarks|has an apikey check that can quit the class|
+### private function initChat()
 
-### changeModel($input)
+Resets chathistory
 
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |integer for the model|
-|Output |reports new model set |
-|Purpose|switch to other model|
-|Remarks|the integer can be found by [/listmodels](https://github.com/roelfrenkema/clsStraico/wiki/Commands#listmodels) |
+### private function listModels()
 
-### chatTime()
+Lists available models
 
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |n/a|
-|Output |n/a |
-|Purpose|add date and time to history|
-|Remarks||
+### private function loadHistory($name)
 
-### debugCompletion()
+Loads a saved history
 
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |none|
-|Output |reports completion info of last call|
-|Purpose|debugging class|
-|Remarks|none|
+### private function saveHistory($name)
 
-### debugInternals()
+Save current history
 
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |none|
-|Output |reports class state |
-|Purpose|debugging class|
-|Remarks|none|
+### private function stopPrompt()
 
+Terminates program
 
-### debugHandeling($input)
+### private function webSearch($strQ)
 
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |a debug class. see commands|
-|Output |debug info |
-|Purpose|debugging class|
-|Remarks|none|
+Executes a websearch
 
-### debugPrice()
+### public function apiCompletion($sysRole, $userInput)
 
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |none|
-|Output |reports price of last call |
-|Purpose|debugging class|
-|Remarks|none|
+Executes the api completion command
 
-### debugUser()
+### public function getInput()
 
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |none|
-|Output |reports current user data |
-|Purpose|debugging class|
-|Remarks|none|
+Readline function to get user input
 
-### debugWords()
+### public function loopModels($userInput)
 
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |none|
-|Output |reports words used in last call |
-|Purpose|debugging class|
-|Remarks|none|
+Loop a prompt through all available models
 
-### getWebpage($url)
+### public function userPrompt($input)
 
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |url of page|
-|Output |report if page was collected |
-|Purpose|retrieve a webpage for usage|
-|Remarks|none|
-
-
-### getInput()
-
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |n/a|
-|Output |string with input |
-|Purpose|retrieve userinput|
-|Remarks|none|
-
-### initChat()
-
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |n/a|
-|Output |n/a |
-|Purpose|clears chat history|
-|Remarks|none|
-
-### listModels()
-
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |none|
-|Output |report models available |
-|Purpose|Show a list of all models with an integer to switch|
-|Remarks|none|
-
-### listHelp()
-
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |none|
-|Output |help page |
-|Purpose|Show help for commands|
-|Remarks|none|
-
-### loadHistory($name)
-
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |$name is history file name without extension|
-|Output |n/a |
-|Purpose|Load History|
-|Remarks|none|
-
-### saveHistory($name)
-
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |$name is history file name without extension|
-|Output |n/a |
-|Purpose|save current history|
-|Remarks|none|
-
-### stopPrompt()
-
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |none (yet) 
-|Output |goodbye |
-|Purpose|Ordely leave class|
-|Remarks|none|
-
-### webSearch( $strQ )
-
-|   |   |
-|---|---|
-| Visibility|private|
-|Input  |websearch term| 
-|Output |search results |
-|Purpose|Find webpages to use|
-|Remarks|none|
-
-
-
+Decision model to proccess input

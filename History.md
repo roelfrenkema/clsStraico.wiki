@@ -1,5 +1,14 @@
 Here changes to the class and documentation are registered.
 
+## Version 1.10.1 - released 28-04-24
+
+As you can see we made a little jump. I cleaned op the class and removed 
+a lot of cruft. Due to the chat history f.i. their is no need for tone
+language and other setting that would be appended to your prompt in the
+past. Also the debug routines went overboard. I will be working on error
+routines next. A lot of methodes where replaced by two methods that serve
+them all. 
+
 ## Version 1.7.1 - released 19-04-24
 
  I updated it to v1.7.0 most important are the /histsave and /histload 
