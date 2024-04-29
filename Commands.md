@@ -70,6 +70,10 @@ Set the active model to number of model found in /listmodels. See command [/list
 ### /setpipe
 
 Set a new pipe string
+
+### /version
+
+Show current version
  
 ### /setwrap
 
