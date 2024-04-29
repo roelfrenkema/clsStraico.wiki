@@ -51,7 +51,7 @@ Coins: 1 - Words: 100
 ```
 The number behind model, here 20, is the number to use in the command /setmodel.
 
-### /logoff
+## /logoff
 
 Stop logging
 
